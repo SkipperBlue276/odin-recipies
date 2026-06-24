@@ -1,1 +1,1 @@
-# odin-recipies
+Test website for demonstrating HTML/CSS ability and Git repo-ing. Although I've had a non-negligable amount of HTML/CSS experience, I'm as of yet unfamiliar with committing to Git, or using a VSM at all.
